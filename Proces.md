@@ -1,0 +1,19 @@
+# Designing
+In eerste instantie moesten we alleen een debriefing maken, dit was alleen voor de eerste 2 dagen. Hierin beschreven wij hoe wij de opdracht hadden geïnterpreteerd. Dit hadden wij daarna naar de opdrachtgever gestuurd en die was erg tevreden over de debriefing. Het scheelde überhaupt een hoop dat Annette (onze opdrachtgever) al een redelijke goede opdrachtbeschrijving had geschreven. 
+
+Daarna gingen wij eigenlijk al vrij snel aan de slag met het ontwerpen van wat de klant eigenlijk wilde. Wij zagen hierin eigenlijk 3 verschillende onderwerpen, wat perfect uitkwam voor ons!
+1. Een grafiek waarbij de zorgverleners kunnen zien hoe het kind elke week heeft bewogen.
+2. Een grafiek over hoe het kind zich voelt, die ook voor de zorgverleners is.
+3. Als laatste worden de grafieken vaak getoond aan de kinderen terwijl ze bij de zorgverleners zitten, de kinderen snappen vrij weinig van de huidige grafieken dus hiervoor moeten wij echt iets beters maken.
+
+### Schetsen eerste week
+Dit zijn de eerste schetsen die wij hebben gemaakt. (https://github.com/kylebot0/foxfit/wiki/Schetsen-week-1 voor de volledige aantal schetsen). Wij hebben uiteindelijk voor Figma.com gekozen, omdat je gemakkelijk ontwerpen kan maken met meerdere mensen tegelijk. Daarnaast konden we de schetsen makkelijk aan de opdrachtgever laten zien door alleen ons scherm te delen. 
+
+##### Activiteit per intensiteit - horizontaal staafdiagram
+Met deze schets kunnen we eigenlijk het eerste probleem tackelen. Hiermee kan de beweging van het kind vergeleken worden per week. De feedback van Annette was redelijk positief over deze grafiek, maar het was in ieder geval zeker dat de kleuren aangepast moesten worden. Omdat het anders een stoplicht effect gaf, wat de kinderen kon ontmoedigen. Daarbij is het ook belangrijk om te zeggen dat we expres voor een bar chart hebben gekozen, omdat de data er goed bij aan sloot.
+![](https://raw.githubusercontent.com/kylebot0/foxfit/master/wiki-assets/Datavis2.png)
+
+Andere goede schetsen die wij hiervoor hadden gemaakt was met een gevulde lijndiagram. Hierbij konden ze de voortgang van de kinderen beter zien, helaas vond Annette deze grafiek niet heel handig. Dit is omdat uit haar eigen onderzoek was gebleken dat lijngrafieken moeilijker te begrijpen waren dan staaf grafieken. Daarom zijn wij ook verder gegaan met de eerste staafgrafiek.
+![](https://raw.githubusercontent.com/kylebot0/foxfit/master/wiki-assets/Line-chart1.png)
+
+#### 
