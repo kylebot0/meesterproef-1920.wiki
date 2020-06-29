@@ -10,6 +10,8 @@ Uiteindelijk hebben wij wel een mooi product opgeleverd voor Annette, waar zij d
 
 ## Vakcriteria
 ### WAFS
+WAFS is een groot onderdeel geweest in ons project, hierbij hebben wij geprobeerd rekening te houden met onderhoudbare code. Daarnaast hebben wij ook een eigen API opgezet zodat we makkelijk onze requests op de frontend konden afhandelen.
+
 #### Criteria
 - De code bevat geen syntaxfouten en is netjes opgemaakt
     - **HOE:** Linter en uitleg in de readme, zodat we allen dezelfde syntax gebruiken.
@@ -26,12 +28,10 @@ Uiteindelijk hebben wij wel een mooi product opgeleverd voor Annette, waar zij d
 - Routing & states kunnen, al dan niet met een micro library, worden gemanaged
     - **HOE:** Binnen het dashboard gebruiken wij een hashrouter om zo verschillende grafieken te laten zien.
     - **WAAROM:** Hierdoor hoeft de statische pagina niet steeds geserveerd te worden aan de client. Dit verbruikt minder data.
-- De user flow en object / class flow zijn visueel gemaakt
-    - **HOE:** De user flow is visueel gemaakt in het interaction diagram. 
-    - **WAAROM:** Dit geeft een beter overzicht van wat de user doet, of waar de user zich bevindt.
-- De interface bevat feedback naar de gebruiker op het moment dat er gewacht moet worden op het laden van data
+
 
 ### CSS to the rescue
+CSS TTR hebben wij proberen toe te passen bij de grafiek voor de kinderen, hier hebben wij planeten gestyled en een raket die een spoor achterlaat. Daarnaast hebben we het cascading gedeelte van css toegepast op het hele dashboard.
 #### Criteria
 - You can show that CSS can be used for more than just styling web pages.
     - **HOE:** CSS wordt voor meer toegepast in de grafiek voor de kinderen.
@@ -44,6 +44,7 @@ Uiteindelijk hebben wij wel een mooi product opgeleverd voor Annette, waar zij d
     - **WAAROM:** Kinderen zullen doordat het interactief is de applicatie meer gaan exploreren, waardoor ze meer te weten komen over de data.
 
 ### Browser-technologies
+Bij browser technologies ging het vooral om de core functionaliteit ontwikkelen van een use case, dit hebben wij gedaan door de case op te delen in 3 verschillende onderdelen en daarvan de core functionaliteit te vinden en uit te werken.
 #### Criteria
 - Student kan de core functionaliteit van een use case doorgronden
     - **HOE:** De core functionaliteit kunnen wij doorgronden, deze staat verder toegelicht in de debriefing.
@@ -53,24 +54,16 @@ Uiteindelijk hebben wij wel een mooi product opgeleverd voor Annette, waar zij d
     - **HOE:** Het probleem is verder uitgelicht in de debriefing, en daar staat ook in hoe wij dit gaan oplossen.
     - **WAAROM:** Doordat we het probleem toelichten, is het makkelijker om het probleem ook op te lossen, hier zijn we meer gefocust op.
 
-### Progressive web apps
-#### Criteria
-- Er is een Service Worker geïmplementeerd; Enkele statische bestanden worden gecached en geserveerd door de Service Worker
-    - **HOE:** (Extra)
-    - **WAAROM:** (Extra)
-
 ### Web-design
+Bij ons project hebben we eigenlijk 2 hele specifieke gebruikers, namelijk de kinderen met astma en de zorgverleners die de kinderen helpen.
 #### Criteria
 - Student laat zien hoe de Exclusive Design Principles zijn toegepast in het ontwerp.
-    - **HOE:** (Komt later)
-    - **WAAROM:** (Komt later)
+    - **HOE:** Het dashboard dat is gebouwd specifiek voor de zorgverleners maken, zodat hun het snappen en de grafiek voor kinderen zo speels mogelijk maken, zodat we inspelen op de kinderen. 
+    - **WAAROM:** Dit is zodat de zorgverleners het dashboard makkelijk kunnen gebruiken en het aan de kinderen kan laten zien.
 - Readme: In de beschrijving van het project staat de opdracht uitgelegd, is het probleem duidelijk beschreven en hoe het probleem is opgelost.
 - Er is een user scenario geschreven dat aansluit bij de identiteit van de test persoon.
     - **HOE:** Wij zullen een user scenario schrijven van zowel het kind als de zorgverlener.
     - **WAAROM:** Dit is om een beter beeld van het doel te krijgen.
-- De student kan een test opzetten.
-    - **HOE:** (komt later)
-    - **WAAROM:** (komt later)
 - De student kan testresultaten toepassen om een ontwerp te verbeteren.
     - **HOE:** We hebben het zo ver het ging met Annette getest en besproken. Nu het lastig is om met de gespecialiseerde zorgverleners te testen is dit the next best thing. Zij heeft wel veel contact gehad met de zorgverleners en is goed op de hoogte van wat zij graag willen en hoe zij het product gaan gebruiken.
 
