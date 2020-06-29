@@ -9,7 +9,7 @@ In het begin waren we erg blij met onze opdrachtgever, Annette gaf nuttige feedb
 Uiteindelijk hebben wij wel een mooi product opgeleverd voor Annette, waar zij dan ook daadwerkelijk erg blij mee is. Ondanks dat de samenwerking af en toe wat stroef ging met de opdrachtgever. Laurens en Koop hebben ons erg geholpen wat betreft de samenwerking met de opdrachtgever en daar wil ik hun nog voor bedanken!
 
 ## Vakcriteria
-### WAFS
+### `WAFS`
 WAFS is een groot onderdeel geweest in ons project, hierbij hebben wij geprobeerd rekening te houden met onderhoudbare code. Daarnaast hebben wij ook een eigen API opgezet zodat we makkelijk onze requests op de frontend konden afhandelen.
 
 #### Criteria
@@ -30,7 +30,7 @@ WAFS is een groot onderdeel geweest in ons project, hierbij hebben wij geprobeer
     - **WAAROM:** Hierdoor hoeft de statische pagina niet steeds geserveerd te worden aan de client. Dit verbruikt minder data.
 
 
-### CSS to the rescue
+### `CSS to the rescue`
 CSS TTR hebben wij proberen toe te passen bij de grafiek voor de kinderen, hier hebben wij planeten gestyled en een raket die een spoor achterlaat. Daarnaast hebben we het cascading gedeelte van css toegepast op het hele dashboard.
 #### Criteria
 - You can show that CSS can be used for more than just styling web pages.
@@ -43,7 +43,7 @@ CSS TTR hebben wij proberen toe te passen bij de grafiek voor de kinderen, hier 
     - **HOE:** Bij de grafieken voor de kinderen is het interactief.
     - **WAAROM:** Kinderen zullen doordat het interactief is de applicatie meer gaan exploreren, waardoor ze meer te weten komen over de data.
 
-### Browser-technologies
+### `Browser-technologies`
 Bij browser technologies ging het vooral om de core functionaliteit ontwikkelen van een use case, dit hebben wij gedaan door de case op te delen in 3 verschillende onderdelen en daarvan de core functionaliteit te vinden en uit te werken.
 #### Criteria
 - Student kan de core functionaliteit van een use case doorgronden
@@ -54,7 +54,7 @@ Bij browser technologies ging het vooral om de core functionaliteit ontwikkelen 
     - **HOE:** Het probleem is verder uitgelicht in de debriefing, en daar staat ook in hoe wij dit gaan oplossen.
     - **WAAROM:** Doordat we het probleem toelichten, is het makkelijker om het probleem ook op te lossen, hier zijn we meer gefocust op.
 
-### Web-design
+### `Web-design`
 Bij ons project hebben we eigenlijk 2 hele specifieke gebruikers, namelijk de kinderen met astma en de zorgverleners die de kinderen helpen.
 #### Criteria
 - Student laat zien hoe de Exclusive Design Principles zijn toegepast in het ontwerp.
