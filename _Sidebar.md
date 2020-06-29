@@ -6,4 +6,4 @@
 - [Meetings](https://github.com/kylebot0/meesterproef-1920/wiki/Meetings)
 - [Feedbacksessies](https://github.com/kylebot0/meesterproef-1920/wiki/Feedbacksessies)
 - [Design Proces](https://github.com/kylebot0/meesterproef-1920/wiki/Proces)
-- [Zelf reflectie]()
+- [Zelf reflectie](https://github.com/kylebot0/meesterproef-1920/wiki/zelf-reflectie)
